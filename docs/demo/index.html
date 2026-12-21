@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="Can you audit a GUI agent from a compressed summary? Test three synthetic cases and see what an evidence ledger changes.">
+  <title>Evidence Ledgers · Interactive Audit</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="cases.js" defer></script>
+  <script src="demo.js" defer></script>
+</head>
+<body>
+  <header class="wrap bar">
+    <a class="brand" href="./"><span aria-hidden="true">◈</span> Evidence Ledgers</a>
+    <a href="https://github.com/stevezkw1998/evidence-ledgers">GitHub <span aria-hidden="true">↗</span></a>
+  </header>
+  <main class="wrap">
+    <p class="kicker">INTERACTIVE AUDIT / SYNTHETIC CASES</p>
+    <h1>Did the agent actually<br class="wide"> finish the job?</h1>
+    <p class="lede">A task summary can sound convincing and still omit the one fact you need. Make a call, then inspect the evidence.</p>
+    <nav id="cases" aria-label="Choose a case" hidden></nav>
+    <div class="board" id="board">
+      <section class="panel challenge" aria-labelledby="task">
+        <p class="kicker" id="case-tag">01 / 03 &nbsp;·&nbsp; FINAL STATE</p>
+        <h2 id="task">Set board export B-5 page size to A3 and retain landscape orientation.</h2>
+        <p class="caption">COMPRESSED NARRATIVE</p>
+        <blockquote id="narrative">“The export was configured for A3 and landscape.”</blockquote>
+        <p class="prompt">What verdict would you record from this summary?</p>
+        <div class="choices" aria-label="Your verdict">
+          <button type="button" data-choice="success" disabled>Success</button>
+          <button type="button" data-choice="failure" disabled>Failure</button>
+          <button type="button" data-choice="abstain" disabled>Abstain</button>
+        </div>
+        <noscript><p>Enable JavaScript to play, or <a href="https://github.com/stevezkw1998/evidence-ledgers/blob/main/data/inputs.jsonl">open the dataset</a>.</p></noscript>
+      </section>
+      <section class="panel audit" aria-labelledby="audit-heading">
+        <p class="kicker">EVIDENCE LEDGER</p>
+        <h2 id="audit-heading">Inspect the trace</h2>
+        <div id="locked" class="locked"><span aria-hidden="true">◈</span><p>Choose a verdict to reveal the relevant steps.</p></div>
+        <div id="revealed" hidden>
+          <ol id="trace" class="trace"></ol>
+          <p class="caption">REQUIREMENT → SOURCE STEP</p>
+          <ul id="pointers" class="pointers"></ul>
+          <div id="result" class="result" role="status" aria-live="polite">
+            <strong id="verdict"></strong><p id="reason"></p><p class="compare" id="comparison"></p>
+          </div>
+          <button type="button" id="next" class="next">Try the next case <span aria-hidden="true">→</span></button>
+        </div>
+      </section>
+    </div>
+    <aside class="sources" aria-label="Study and data links">
+      <div><h2>Try it on your own evaluator.</h2><p>Three examples from a 16-case synthetic smoke test. These are invented state records, not screenshots or a reproduction of the paper’s experiments.</p></div>
+      <div class="links">
+        <a href="https://github.com/stevezkw1998/evidence-ledgers/blob/main/docs/dataset-card.md">Dataset card ↗</a>
+        <a href="https://openreview.net/forum?id=XwNPAKZpAy">OpenReview ↗</a>
+        <a href="https://trustmoreai.github.io/workshop2026/#accepted-papers">Workshop ↗</a>
+        <a href="https://github.com/stevezkw1998/evidence-ledgers#cite">Cite this work ↗</a>
+      </div>
+    </aside>
+  </main>
+  <footer class="wrap footer">Kewen Zhu · Research companion for <em>Evidence Ledgers for Auditing Compressed GUI-Agent Trajectories</em></footer>
+</body>
+</html>

@@ -1,0 +1,45 @@
+:root{--bg:#0b1220;--card:#111c2e;--line:#33415a;--text:#f4f6fc;--muted:#bec9dc;--accent:#84efd5;--bad:#ffc0af;--warm:#ffe2a3;--mono:ui-monospace,SFMono-Regular,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse 52rem 34rem at 70% 0%,#193044 0,transparent 70%),var(--bg);color:var(--text);font:16px/1.55 system-ui,sans-serif}
+.wrap{width:min(100% - 2.5rem,68rem);margin-inline:auto}
+.bar{height:4.8rem;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);font-size:.95rem}
+a{color:var(--accent);text-underline-offset:.22em}
+.brand{color:var(--text);font-weight:760;text-decoration:none;letter-spacing:-.03em}
+.brand span{color:var(--accent);margin-right:.38rem;font-size:1.17em}
+main{padding-top:clamp(2rem,5vw,4.2rem)}
+h1,h2,p{margin-top:0}
+h1{font-size:clamp(2.58rem,7vw,5.12rem);letter-spacing:-.075em;line-height:.99;margin-bottom:1rem;font-weight:780}
+.lede{color:var(--muted);max-width:37rem;margin-bottom:1.5rem;font-size:1.08rem}
+.kicker,.caption{font:600 .77rem/1.4 var(--mono);letter-spacing:.1em;color:var(--accent);margin-bottom:.63rem}
+.caption{color:var(--muted);margin-top:1rem}
+#cases{display:flex;flex-wrap:wrap;gap:.4rem;margin:0 0 .8rem}
+#cases button{border-radius:999px;padding:.43rem .77rem;font-size:.84rem}
+button,input,a{-webkit-tap-highlight-color:transparent}
+button{font:inherit;color:var(--text);background:#152238;border:1px solid #4a5e7b;border-radius:.6rem;padding:.55rem .9rem;min-height:2.75rem;cursor:pointer;font-weight:650}
+button:hover:not(:disabled){background:#20364d}
+button[aria-current="true"],button[aria-pressed="true"]{border-color:var(--accent);background:#153738;color:var(--accent)}
+button:disabled{opacity:.55;cursor:default}
+:focus-visible{outline:3px solid var(--warm);outline-offset:3px}
+[hidden],#cases[hidden]{display:none!important}
+.board{display:grid;grid-template-columns:minmax(0,1.06fr) minmax(0,1fr);gap:.85rem;align-items:stretch}
+.panel{border:1px solid var(--line);background:var(--card);border-radius:1rem;padding:clamp(1.1rem,3vw,1.65rem);min-width:0}
+.panel h2{font-size:clamp(1.28rem,2.4vw,1.68rem);line-height:1.2;letter-spacing:-.036em;margin-bottom:1rem}
+.challenge blockquote{margin:.45rem 0 1rem;padding:.8rem .95rem;border-left:.18rem solid var(--accent);background:#17263a;border-radius:0 .55rem .55rem 0;color:var(--text)}
+.prompt{margin-bottom:.5rem;color:var(--muted);font-size:.93rem}
+.choices{display:flex;flex-wrap:wrap;gap:.45rem}
+.locked{min-height:9.3rem;border:1px dashed #58718b;border-radius:.7rem;display:grid;place-content:center;text-align:center;color:var(--muted);padding:1rem}
+.locked span{color:var(--accent);font-size:1.55rem}.locked p{margin:0}
+.trace,.pointers{list-style:none;padding:0;margin:0}
+.trace li,.pointers li{display:flex;gap:.6rem;align-items:baseline;padding:.43rem .2rem;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.trace code,.pointers code{font:650 .76rem var(--mono);color:var(--accent);flex:none}
+.trace .decisive{color:var(--warm);border-left:2px solid var(--warm);padding-left:.45rem}
+.result{margin-top:.9rem;border:1px solid #526786;border-radius:.68rem;padding:.7rem .8rem;background:#18283e}
+.result strong{color:var(--accent)}.result[data-verdict="failure"] strong{color:var(--bad)}.result[data-verdict="abstain"] strong{color:var(--warm)}
+.result p{margin:.25rem 0 0}.compare{color:var(--muted);font-size:.87rem}
+.next{margin-top:.75rem}
+.sources{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:1rem;border-top:1px solid var(--line);margin-top:2.1rem;padding-top:1.2rem}
+.sources h2{font-size:1.08rem;margin-bottom:.4rem}.sources p,.footer{color:var(--muted);font-size:.91rem}
+.links{display:grid;grid-template-columns:repeat(2,auto);gap:.35rem 1rem;align-content:start;font-size:.91rem}
+.footer{border-top:1px solid var(--line);margin-top:1rem;padding-block:1rem 1.5rem}
+@media(max-width:41rem){.wrap{width:calc(100% - 1.6rem)}.board,.sources{grid-template-columns:1fr}.wide{display:none}.links{justify-content:start}.bar{height:3.6rem}.choices button{flex:1;padding-inline:.45rem}.locked{min-height:6rem}}
+@media(prefers-reduced-motion:no-preference){button,a{transition:color .14s,background .14s,border-color .14s}}
