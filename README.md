@@ -21,7 +21,7 @@ python3 evaluator.py score /tmp/evidence-ledgers-predictions.jsonl
 
 No API key, model download, or pip install. To plug in your own evaluator, read [inputs](data/inputs.jsonl), write JSONL predictions, and run the same scorer. Never include the [reference labels](data/labels.jsonl) in evaluator input. These are synthetic cases, **not** the paper's experiments.
 
-[Dataset card](docs/dataset-card.md) · [Machine-readable manifest](benchmark.json) · [JSON Schema](schema/records.schema.json) · [Agent quick start](AGENTS.md)
+[Hugging Face Datasets mirror](https://huggingface.co/datasets/stevezkw/evidence-ledgers-mini) · [Dataset card](docs/dataset-card.md) · [Machine-readable manifest](benchmark.json) · [JSON Schema](schema/records.schema.json) · [Agent quick start](AGENTS.md)
 
 ## What the paper found
 
