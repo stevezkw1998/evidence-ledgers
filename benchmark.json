@@ -1,15 +1,24 @@
 {
   "id": "evidence-ledgers-mini",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "name": "Evidence Ledgers Mini",
   "task": "Source-grounded post-execution auditing of compressed GUI-agent trajectories",
   "case_count": 16,
   "synthetic": true,
   "requires_network": false,
   "requires_model": false,
-  "inputs": {"path": "data/inputs.jsonl", "schema": "schema/records.schema.json#/$defs/input"},
-  "gold_labels": {"path": "data/labels.jsonl", "schema": "schema/records.schema.json#/$defs/label"},
-  "predictions": {"format": "jsonl", "schema": "schema/records.schema.json#/$defs/prediction"},
+  "inputs": {
+    "path": "data/inputs.jsonl",
+    "schema": "schema/records.schema.json#/$defs/input"
+  },
+  "gold_labels": {
+    "path": "data/labels.jsonl",
+    "schema": "schema/records.schema.json#/$defs/label"
+  },
+  "predictions": {
+    "format": "jsonl",
+    "schema": "schema/records.schema.json#/$defs/prediction"
+  },
   "quickstart": [
     "python3 evaluator.py baseline --output /tmp/evidence-ledgers-predictions.jsonl",
     "python3 evaluator.py score /tmp/evidence-ledgers-predictions.jsonl",
@@ -17,5 +26,25 @@
   ],
   "dataset_card": "docs/dataset-card.md",
   "citation": "CITATION.cff",
-  "paper_record": "https://openreview.net/forum?id=XwNPAKZpAy"
+  "paper_record": "https://openreview.net/forum?id=XwNPAKZpAy",
+  "licenses": {
+    "code": {
+      "spdx": "MIT",
+      "notice": "LICENSE",
+      "paths": [
+        "demo.py",
+        "evaluator.py",
+        "test_demo.py",
+        "test_evaluator.py"
+      ]
+    },
+    "synthetic_data": {
+      "spdx": "CC-BY-4.0",
+      "notice": "data/LICENSE.md",
+      "paths": [
+        "data/inputs.jsonl",
+        "data/labels.jsonl"
+      ]
+    }
+  }
 }

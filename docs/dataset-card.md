@@ -33,3 +33,7 @@ python3 evaluator.py score predictions.jsonl
 ```
 
 Report verdict agreement alongside coverage and false-success counts. If comparing systems, hold the available evidence, prompt inputs and scoring rules fixed. The deterministic baseline is a check of the file contract and the pointer rules, not a performance claim about models. These public cases are suitable for development and integration; don't train on them and call the resulting score independent validation.
+
+## License and attribution
+
+The two synthetic JSONL files are available under [CC BY 4.0](../data/LICENSE.md). Credit Kewen Zhu and the Evidence Ledgers Mini repository; link to the license and indicate changes. This is separate from the paper license.

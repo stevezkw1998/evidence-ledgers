@@ -59,3 +59,9 @@ If you discuss the paper, cite the manuscript rather than the toy demo. The publ
 ```
 
 When opening an issue, please use synthetic or scrubbed examples; don't attach private GUI traces or credentials.
+
+## License
+
+- **Code:** the original Python code and tests in this repository are available under the [MIT License](LICENSE).
+- **Synthetic benchmark data:** the two JSONL files in `data/` are available under [CC BY 4.0](data/LICENSE.md). Credit **Kewen Zhu, Evidence Ledgers Mini**, link to this repository and the license, and indicate any modifications.
+- **Paper and original research materials:** neither repository license changes the manuscript's separate license or covers the original experimental data, screenshots, or third-party materials.
