@@ -1,16 +1,20 @@
 # Evidence Ledgers
 
-**Can a compressed GUI-agent trace still support an audit?** This is the companion repository for *Evidence Ledgers for Auditing Compressed GUI-Agent Trajectories* by Kewen Zhu.
+**Evidence Ledgers Mini** is a 16-case synthetic benchmark for GUI-agent evaluation. It tests whether an evaluator can judge a compressed trajectory or should abstain because evidence is missing.
+
+Suppose an agent must close two tickets. If both are visibly closed, the verdict is `success`. A ticket shown still open means `failure`. If the trace only shows that the second ticket was viewed, the evaluator should `abstain`.
+
+**[Try the interactive browser demo](https://stevezkw1998.github.io/evidence-ledgers/demo/)** · [Run the 16-case benchmark](#run-the-16-case-benchmark) · [Hugging Face dataset](https://huggingface.co/datasets/stevezkw/evidence-ledgers-mini) · [Dataset card](docs/dataset-card.md)
 
 [Workshop abstract and acceptance listing](https://trustmoreai.github.io/workshop2026/#accepted-papers) · [OpenReview record](https://openreview.net/forum?id=XwNPAKZpAy) · [How to cite](#cite)
 
-Accepted for oral presentation at TRUSTMORE 2026, co-located with IEEE BigData 2026. This repository does not represent an IEEE proceedings publication. An arXiv submission is under consideration; no public arXiv identifier is listed here yet.
+This repository accompanies *Evidence Ledgers for Auditing Compressed GUI-Agent Trajectories* by Kewen Zhu.
 
-**[Try the interactive browser demo](https://stevezkw1998.github.io/evidence-ledgers/demo/)** — make your own audit verdict, then reveal the evidence. No sign-in or setup.
+Accepted for oral presentation at TRUSTMORE 2026, co-located with IEEE BigData 2026. This repository does not represent an IEEE proceedings publication. An arXiv submission is under consideration; no public arXiv identifier is listed here yet.
 
 ## Run the 16-case benchmark
 
-**Evidence Ledgers Mini** is a dependency-free GUI-agent evaluation smoke test with four groups: missing evidence, contradictory final state, wrong evidence pointers, and clean controls.
+The benchmark contains four groups covering missing evidence, contradictory final state, wrong evidence pointers, and clean controls. It is a compact GUI-agent evaluation smoke test rather than a claim about broad model performance.
 
 ```sh
 git clone https://github.com/stevezkw1998/evidence-ledgers.git
@@ -19,9 +23,9 @@ python3 evaluator.py baseline --output /tmp/evidence-ledgers-predictions.jsonl
 python3 evaluator.py score /tmp/evidence-ledgers-predictions.jsonl
 ```
 
-No API key, model download, or pip install. To plug in your own evaluator, read [inputs](data/inputs.jsonl), write JSONL predictions, and run the same scorer. Never include the [reference labels](data/labels.jsonl) in evaluator input. These are synthetic cases, **not** the paper's experiments.
+No API key, model download, or pip install is needed. To plug in an evaluator, read [inputs](data/inputs.jsonl), emit one JSONL prediction per case, and run the scorer. Predictions use `id`, `verdict`, and `evidence_steps`. Never include the [reference labels](data/labels.jsonl) in evaluator input. These are synthetic cases and are separate from the paper's experiments.
 
-[Hugging Face Datasets mirror](https://huggingface.co/datasets/stevezkw/evidence-ledgers-mini) · [Dataset card](docs/dataset-card.md) · [Machine-readable manifest](benchmark.json) · [JSON Schema](schema/records.schema.json) · [Agent quick start](AGENTS.md)
+[Machine-readable manifest](benchmark.json) · [JSON Schema](schema/records.schema.json) · [Agent quick start](AGENTS.md)
 
 ## What the paper found
 

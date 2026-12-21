@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Evidence Ledgers Mini · Synthetic GUI-Agent Audit Benchmark</title>
+  <link rel="canonical" href="https://stevezkw1998.github.io/evidence-ledgers/">
+  <meta name="description" content="Evidence Ledgers Mini is a 16-case synthetic benchmark for auditing compressed GUI-agent trajectories and deciding when to abstain.">
+  <meta property="og:title" content="Evidence Ledgers Mini · Synthetic GUI-Agent Audit Benchmark">
+  <meta property="og:description" content="A small, source-grounded benchmark for auditing compressed GUI-agent trajectories and deciding when to abstain.">
+  <meta property="og:url" content="https://stevezkw1998.github.io/evidence-ledgers/">
+  <link rel="stylesheet" href="demo/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dataset",
+    "name": "Evidence Ledgers Mini",
+    "description": "A 16-case synthetic benchmark for source-grounded auditing of compressed GUI-agent trajectories.",
+    "url": "https://stevezkw1998.github.io/evidence-ledgers/",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "creator": {
+      "@type": "Person",
+      "name": "Kewen Zhu"
+    },
+    "sameAs": "https://huggingface.co/datasets/stevezkw/evidence-ledgers-mini",
+    "isAccessibleForFree": true,
+    "distribution": {
+      "@type": "DataDownload",
+      "contentUrl": "https://raw.githubusercontent.com/stevezkw1998/evidence-ledgers/main/data/inputs.jsonl",
+      "encodingFormat": "application/jsonl"
+    }
+  }
+  </script>
+  <style>
+    .hero-copy{max-width:48rem}.hero-copy h1{letter-spacing:-.038em;word-spacing:.045em;line-height:1.05;font-weight:740;font-size:clamp(2.25rem,6vw,4.4rem);text-wrap:balance}.hero-copy .lede{max-width:43rem}.actions{display:flex;flex-wrap:wrap;gap:.55rem;margin:1.35rem 0 2rem}.actions a{display:inline-block;border:1px solid #4a5e7b;border-radius:.6rem;padding:.6rem .9rem;text-decoration:none;font-weight:650}.actions a:first-child{background:#153738;border-color:var(--accent);color:var(--accent)}.outcomes{display:grid;grid-template-columns:repeat(3,1fr);gap:.85rem;margin-top:1.5rem}.outcomes .panel{padding:1rem 1.1rem}.outcomes h2{font-size:1.05rem;margin-bottom:.35rem}.outcomes p{color:var(--muted);font-size:.92rem;margin:0}@media(max-width:41rem){.outcomes{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <header class="wrap bar">
+    <a class="brand" href="./"><span aria-hidden="true">◈</span> Evidence Ledgers Mini</a>
+    <a href="https://github.com/stevezkw1998/evidence-ledgers">GitHub <span aria-hidden="true">↗</span></a>
+  </header>
+  <main class="wrap">
+    <p class="kicker">SYNTHETIC BENCHMARK / GUI-AGENT AUDITING</p>
+    <div class="hero-copy">
+      <h1>When should a GUI evaluator abstain?</h1>
+      <p class="lede">Evidence Ledgers Mini is a 16-case synthetic benchmark for auditing compressed GUI-agent trajectories. It tests whether a summary supports success or failure, and when an evaluator should abstain.</p>
+    </div>
+    <div class="actions">
+      <a href="./demo/">Try the interactive demo <span aria-hidden="true">→</span></a>
+      <a href="https://github.com/stevezkw1998/evidence-ledgers#run-the-16-case-benchmark">Run the benchmark ↗</a>
+    </div>
+    <p class="caption">EXAMPLE · An agent was asked to close two tickets.</p>
+    <section class="outcomes" aria-label="Possible audit outcomes">
+      <article class="panel"><h2>Success</h2><p>Both tickets are shown closed with valid evidence.</p></article>
+      <article class="panel"><h2>Failure</h2><p>Evidence shows that one of the two tickets remains open.</p></article>
+      <article class="panel"><h2>Abstain</h2><p>One ticket is closed. The trace only shows that the agent viewed the other.</p></article>
+    </section>
+    <aside class="sources" aria-label="Benchmark links">
+      <div><h2>Explore the source material.</h2><p>The 16 cases use fictional screen observations created for this benchmark. The paper reports a separate study.</p></div>
+      <div class="links">
+        <a href="https://huggingface.co/datasets/stevezkw/evidence-ledgers-mini">Hugging Face dataset ↗</a>
+        <a href="https://github.com/stevezkw1998/evidence-ledgers/blob/main/docs/dataset-card.md">Dataset card ↗</a>
+        <a href="https://openreview.net/forum?id=XwNPAKZpAy">Citation record ↗</a>
+        <a href="https://github.com/stevezkw1998/evidence-ledgers#cite">How to cite ↗</a>
+      </div>
+    </aside>
+  </main>
+  <footer class="wrap footer">Evidence Ledgers Mini · Synthetic data for GUI-agent auditing</footer>
+</body>
+</html>
