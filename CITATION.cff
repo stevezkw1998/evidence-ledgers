@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you cite the study, please use the preferred citation below."
+title: "Evidence Ledgers: companion demo"
+authors:
+  - given-names: Kewen
+    family-names: Zhu
+repository-code: "https://github.com/stevezkw1998/evidence-ledgers"
+preferred-citation:
+  type: unpublished
+  authors:
+    - given-names: Kewen
+      family-names: Zhu
+  title: "Evidence Ledgers for Auditing Compressed GUI-Agent Trajectories"
+  year: 2026
+  url: "https://openreview.net/forum?id=XwNPAKZpAy"
+  notes: "Accepted for oral presentation at TRUSTMORE 2026."
