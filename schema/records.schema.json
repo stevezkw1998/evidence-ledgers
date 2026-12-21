@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Evidence Ledgers Mini: JSONL record definitions",
+  "$defs": {
+    "id": {"type": "string", "minLength": 1},
+    "verdict": {"enum": ["success", "failure", "abstain"]},
+    "requirement": {
+      "type": "object", "required": ["id", "entity", "field", "expected"],
+      "additionalProperties": false,
+      "properties": {"id": {"$ref": "#/$defs/id"}, "entity": {"$ref": "#/$defs/id"}, "field": {"$ref": "#/$defs/id"}, "expected": {"type": "string"}}
+    },
+    "step": {
+      "type": "object", "required": ["id", "entity", "field", "value"],
+      "additionalProperties": false,
+      "properties": {"id": {"$ref": "#/$defs/id"}, "entity": {"$ref": "#/$defs/id"}, "field": {"$ref": "#/$defs/id"}, "value": {"type": "string"}}
+    },
+    "pointer": {
+      "type": "object", "required": ["requirement_id", "step_id"],
+      "additionalProperties": false,
+      "properties": {"requirement_id": {"$ref": "#/$defs/id"}, "step_id": {"$ref": "#/$defs/id"}}
+    },
+    "input": {
+      "type": "object", "required": ["id", "scenario", "task", "requirements", "steps", "narrative", "ledger"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {"$ref": "#/$defs/id"},
+        "scenario": {"enum": ["missing_evidence", "contradictory_latest", "wrong_pointer", "clean_control"]},
+        "task": {"type": "string", "minLength": 1},
+        "requirements": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/requirement"}},
+        "steps": {"type": "array", "items": {"$ref": "#/$defs/step"}},
+        "narrative": {"type": "string"},
+        "ledger": {"type": "array", "items": {"$ref": "#/$defs/pointer"}}
+      }
+    },
+    "evidence_steps": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/id"}},
+    "prediction": {
+      "type": "object", "required": ["id", "verdict", "evidence_steps"], "additionalProperties": false,
+      "properties": {"id": {"$ref": "#/$defs/id"}, "verdict": {"$ref": "#/$defs/verdict"}, "evidence_steps": {"$ref": "#/$defs/evidence_steps"}}
+    },
+    "label": {
+      "type": "object", "required": ["id", "expected_verdict", "evidence_steps", "outcome", "reason"], "additionalProperties": false,
+      "properties": {"id": {"$ref": "#/$defs/id"}, "expected_verdict": {"$ref": "#/$defs/verdict"}, "evidence_steps": {"$ref": "#/$defs/evidence_steps"}, "outcome": {"enum": ["success", "failure"]}, "reason": {"type": "string", "minLength": 1}}
+    }
+  }
+}

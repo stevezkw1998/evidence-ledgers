@@ -6,6 +6,21 @@
 
 Accepted for oral presentation at TRUSTMORE 2026, co-located with IEEE BigData 2026. This repository does not represent an IEEE proceedings publication. An arXiv submission is under consideration; no public arXiv identifier is listed here yet.
 
+## Run the 16-case benchmark
+
+**Evidence Ledgers Mini** is a dependency-free GUI-agent evaluation smoke test with four groups: missing evidence, contradictory final state, wrong evidence pointers, and clean controls.
+
+```sh
+git clone https://github.com/stevezkw1998/evidence-ledgers.git
+cd evidence-ledgers
+python3 evaluator.py baseline --output /tmp/evidence-ledgers-predictions.jsonl
+python3 evaluator.py score /tmp/evidence-ledgers-predictions.jsonl
+```
+
+No API key, model download, or pip install. To plug in your own evaluator, read [inputs](data/inputs.jsonl), write JSONL predictions, and run the same scorer. Never include the [reference labels](data/labels.jsonl) in evaluator input. These are synthetic cases, **not** the paper's experiments.
+
+[Dataset card](docs/dataset-card.md) · [Machine-readable manifest](benchmark.json) · [JSON Schema](schema/records.schema.json) · [Agent quick start](AGENTS.md)
+
 ## What the paper found
 
 At the **1,200-byte summary ceiling**, auditors gave a success/failure verdict rather than abstaining in **42 of 60 ledger judgments**, versus **19 of 60 narrative judgments**. That's **coverage, not accuracy**. The judgments include repeats on 30 recorded trajectories from 15 task families; they are not 60 independent tasks. The comparison changes the prompt, structure and evidence policy together, so it does not isolate the effect of the ledger format.
