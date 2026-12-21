@@ -6,6 +6,8 @@
 
 Accepted for oral presentation at TRUSTMORE 2026, co-located with IEEE BigData 2026. This repository does not represent an IEEE proceedings publication. An arXiv submission is under consideration; no public arXiv identifier is listed here yet.
 
+**[Try the interactive browser demo](https://stevezkw1998.github.io/evidence-ledgers/demo/)** — make your own audit verdict, then reveal the evidence. No sign-in or setup.
+
 ## Run the 16-case benchmark
 
 **Evidence Ledgers Mini** is a dependency-free GUI-agent evaluation smoke test with four groups: missing evidence, contradictory final state, wrong evidence pointers, and clean controls.
