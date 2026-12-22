@@ -9,3 +9,5 @@
 - **Discover:** `benchmark.json` lists canonical data, schemas, and entry points. `docs/dataset-card.md` describes provenance, evidence rules, and intended use.
 - **Interpret:** Coverage is the share of non-abstentions; it is not accuracy. Never call this synthetic smoke test a reproduction of the manuscript or a comparative model benchmark.
 - **Cite:** See `CITATION.cff` and the [README](README.md#cite). Do not treat the workshop acceptance or arXiv submission number as a formal publication.
+
+- **Experimental public-log receipt pilot:** see `benchmarks/receipts/README.md` for the pinned τ-bench source, exact reproduction commands, results and limitations; `receipts.py` is the dependency-free API. The optional Inspect AI scorer has a mock-model smoke test. Do not conflate this with the 16 synthetic cases or the paper.

@@ -12,6 +12,17 @@ This repository accompanies *Evidence Ledgers for Auditing Compressed GUI-Agent 
 
 Accepted for oral presentation at TRUSTMORE 2026, co-located with IEEE BigData 2026. This repository does not represent an IEEE proceedings publication. An arXiv submission is under consideration; no public arXiv identifier is listed here yet.
 
+## Experimental receipt verifier and public-log pilot
+
+A separate, dependency-free [postcondition receipt checker](receipts.py)
+returns success, failure or unknown from trusted state observations. The
+[public τ-bench replay pilot](benchmarks/receipts/README.md) covers 208 historical
+runs across 13 tasks in retail and airline. It includes exact-call and
+state-recency baselines, byte budgets, an exploratory write-scope guard,
+and an offline-tested [Inspect AI scorer](integrations/inspect_scorer.py).
+It is not the manuscript's original experiment, a proof of new scientific
+novelty, or a production authorization system.
+
 ## Run the 16-case benchmark
 
 The benchmark contains four groups covering missing evidence, contradictory final state, wrong evidence pointers, and clean controls. It is a compact GUI-agent evaluation smoke test rather than a claim about broad model performance.
