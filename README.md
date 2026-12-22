@@ -14,6 +14,15 @@ This repository accompanies *Evidence Ledgers for Auditing Compressed GUI-Agent 
 
 Accepted for oral presentation at TRUSTMORE 2026, co-located with IEEE BigData 2026. This repository does not represent an IEEE proceedings publication. An arXiv submission is under consideration; no public arXiv identifier is listed here yet.
 
+## GUI evidence ablation on CUAStepBench
+
+The [supplementary technical report and offline count verifier](benchmarks/gui-ablation/README.md)
+cover two separate studies of real desktop and mobile GUI trajectories. All four
+format and evidence-policy conditions abstained on 48 of 60 trajectories. In a
+fresh 24-trajectory comparison, adding screenshots to OCR yielded 11 more
+answers, including five additional false successes. Both studies stopped at
+their decision thresholds. The release contains aggregate results only.
+
 ## Experimental receipt verifier and public-log pilot
 
 A separate, dependency-free [postcondition receipt checker](receipts.py)
