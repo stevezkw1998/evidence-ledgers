@@ -1,5 +1,7 @@
 # Evidence Ledgers
 
+**[Paper page: abstract and citation](https://stevezkw1998.github.io/evidence-ledgers/paper/)**
+
 **Evidence Ledgers Mini** is a 16-case synthetic benchmark for GUI-agent evaluation. It tests whether an evaluator can judge a compressed trajectory or should abstain because evidence is missing.
 
 Suppose an agent must close two tickets. If both are visibly closed, the verdict is `success`. A ticket shown still open means `failure`. If the trace only shows that the second ticket was viewed, the evaluator should `abstain`.
