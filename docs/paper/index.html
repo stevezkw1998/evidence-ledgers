@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Evidence Ledgers for Auditing Compressed GUI-Agent Trajectories | Kewen Zhu</title>
+<link rel="canonical" href="https://stevezkw1998.github.io/evidence-ledgers/paper/">
+<meta name="description" content="Kewen Zhu’s study of evidence coverage and errors in audits of compressed GUI-agent trajectories: abstract, citation, and companion demo.">
+<meta name="robots" content="index, follow">
+<meta name="citation_title" content="Evidence Ledgers for Auditing Compressed GUI-Agent Trajectories">
+<meta name="citation_author" content="Kewen Zhu">
+<meta name="citation_publication_date" content="2026">
+<meta name="citation_abstract_html_url" content="https://stevezkw1998.github.io/evidence-ledgers/paper/">
+<meta property="og:title" content="Evidence Ledgers for Auditing Compressed GUI-Agent Trajectories">
+<meta property="og:description" content="Paper abstract, citation, source record, and companion demo.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://stevezkw1998.github.io/evidence-ledgers/paper/">
+<style>
+:root{color-scheme:light dark;--bg:#f7f8fc;--ink:#152137;--sub:#354766;--accent:#135c63;--line:#bac9db;--well:#e9f0f5}
+@media(prefers-color-scheme:dark){:root{--bg:#0e1829;--ink:#f4f7fc;--sub:#c6d3e7;--accent:#9cffe6;--line:#52647f;--well:#1b2a40}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.68 system-ui,sans-serif}
+main{width:min(100% - 2rem,48rem);margin:auto;padding:clamp(1.5rem,6vw,4rem) 0}
+h1{font-size:clamp(2.25rem,6vw,4rem);letter-spacing:-.055em;line-height:1.03;margin:.8rem 0 1rem}h2{font-size:1.35rem;line-height:1.25;margin:1.65rem 0 .55rem}
+p{margin:.25rem 0 .8rem}.eyebrow{color:var(--accent);font:700 .8rem/1.4 ui-monospace,monospace;letter-spacing:.1em}
+.byline{color:var(--sub)}.status{border-left:3px solid var(--accent);padding-left:.8rem;color:var(--sub)}
+nav{display:flex;flex-wrap:wrap;gap:.2rem 1.1rem;border-block:1px solid var(--line);margin:1.2rem 0;padding:.65rem 0}
+a{color:var(--accent);text-underline-offset:.22em}a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+pre{overflow:auto;background:var(--well);border:1px solid var(--line);border-radius:.5rem;padding:.8rem;font:.85rem/1.55 ui-monospace,monospace}
+</style>
+</head>
+<body><main>
+<header><p class="eyebrow">RESEARCH MANUSCRIPT · 2026</p>
+<h1>Evidence Ledgers for Auditing Compressed GUI-Agent Trajectories</h1>
+<p class="byline">Kewen Zhu</p>
+<p class="status">Accepted for oral presentation at TRUSTMORE 2026, co-located with IEEE BigData 2026. This is not an IEEE proceedings publication. No public full-text PDF is linked here.</p></header>
+<section aria-labelledby="abstract-heading"><h2 id="abstract-heading">Abstract</h2>
+<p>Auditing a GUI agent from a compressed trajectory is an evidence problem: a concise account can omit the screen state needed to verify a task. We study 30 recorded AJ-Bench trajectories from 15 task families, complemented by a local counterfactual mechanism study. Fresh native contexts turn complete image–action trajectories into either ordinary narratives or requirement-level evidence ledgers, each under 1,200- or 2,400-byte payload caps. Fresh auditors make 360 success/failure/abstain judgments across six conditions. Ledger packets have higher coverage than narratives in this cohort (42/60 versus 19/60 at 1,200 bytes), but the treatment changes prompt, format, and stated evidence policy together. A post hoc fresh-call ablation of frozen 1,200-byte ledgers finds little observed change after mechanically removing status labels or rendering the same facts and steps as prose. Full packets resolve 57/60 decisions but average 19.2 images; adding independently selected images to a 1,200-byte narrative resolves 43/60 decisions at extra image cost. A claim-level follow-up rates 254 claims for source support and tests controlled text insertion on five eligible episodes, finding three additional correct judgments and no losses relative to control facts among eight binary-scored pairs, with no eligible failures. We report directional errors, abstention, payloads, and exploratory source fidelity. The operational result is a trade-off: evidence availability can increase resolution while changing false-success risk, so compressed evaluation should expose uncertainty rather than treat every judgment as equally verifiable.</p>
+</section>
+<nav aria-label="Paper and companion resources">
+<a href="https://openreview.net/forum?id=XwNPAKZpAy">OpenReview paper record</a>
+<a href="https://trustmoreai.github.io/workshop2026/#accepted-papers">Workshop listing</a>
+<a href="https://github.com/stevezkw1998/evidence-ledgers">GitHub</a>
+<a href="../demo/">Interactive demo</a>
+<a href="https://huggingface.co/datasets/stevezkw/evidence-ledgers-mini">Hugging Face dataset</a>
+</nav>
+<p>The demo and released dataset contain synthetic examples, not the manuscript’s original experimental traces.</p>
+<section aria-labelledby="citation-heading"><h2 id="citation-heading">Citation</h2>
+<p><a href="https://github.com/stevezkw1998/evidence-ledgers/blob/main/CITATION.cff">CITATION.cff</a></p>
+<pre tabindex="0" aria-label="BibTeX citation"><code>@unpublished{zhu2026evidenceledgers,
+  author = {Zhu, Kewen},
+  title  = {Evidence Ledgers for Auditing Compressed {GUI}-Agent Trajectories},
+  year   = {2026},
+  note   = {Accepted for oral presentation at TRUSTMORE 2026},
+  url    = {https://openreview.net/forum?id=XwNPAKZpAy}
+}</code></pre>
+</section></main></body></html>
